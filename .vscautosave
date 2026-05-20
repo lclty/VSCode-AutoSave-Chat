@@ -1,0 +1,13 @@
+name = [string.json] #导出的JSON的文件名称
+gitset = [project,on,off] #project即沿用项目文件夹中的设定，on即自定义设定，off即关闭
+
+#以下所有带有注释的项都是可选项
+#只有在gitset = on 下列设置才起作用
+gitremote = [远程仓库地址]
+gitbranch = [分支名称] #默认是main
+gitproxy = [代理地址] #如果需要使用代理访问远程仓库，可以在这里设置代理地址
+gitemail = [邮箱地址] #提交时使用的邮箱地址
+gitusername = [用户名] #提交时使用的用户名
+
+#只有在gitset = on或gitset = project 下列设置才起作用
+gitcommitmsg = [提交信息] #默认是提交的日期+时分秒，比如20260601003005
